@@ -1,5 +1,3 @@
-# Current Supported Clients
-
 * Silver
 * _Carbonite*_
 
